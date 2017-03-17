@@ -28,6 +28,32 @@
         "author": {
             "type": String,
             "required": True,
+        },
+
+        // array d'objets contenant les commandes
+        "commands": [
+          {
+            "name": {
+                 "type": String,
+                 "required": True
+
+            },
+            "phonetic": {
+                 "type": String,
+                 "required": True
+            },
+            "exec": {
+                 "type": String,
+                 "required": True
+
+            }
+          }
+        ],
+
+        // facultatif
+        "options": {
+            "type": JSON object,
+            "required: False
         }
      }
 
