@@ -1,4 +1,4 @@
-{
+`{
     // nom du plugin, unique
     "name": {
         "type": String,
@@ -26,4 +26,4 @@
         "type": String,
         "required": True,
     },
-}
+}`
