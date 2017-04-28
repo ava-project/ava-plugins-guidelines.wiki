@@ -23,6 +23,12 @@ Just below a representation of a repository for a plugin `git` written in `Pytho
 As you can see, the folder of the plugin should have the explicit name of the plugin. It contains two files, the `manifest.json` and the python file `git.py`.
 
 
+Alright, you are almost ready to write the code :) Just below you will find every guideline to write the configuration file and to develop you plugin according the language you choose.
+
+
+### Write the plugin!
+
+
 * #### Configuration file
 
 [how write the manifest.json](https://github.com/ava-project/ava-plugins-guidelines/wiki/Plugin-configuration-file-description-(JSON))
