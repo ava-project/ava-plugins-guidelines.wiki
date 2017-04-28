@@ -11,7 +11,7 @@ You'll see there are only 4 rules to create your plugin... "What only 4? this gu
 We are using `Python3`, only!
 
 
-* Plugin conception
+* Plugin conception:
 
-You plugin must be conceived as a `Python` class ! 
+You plugin must be conceived as a `Python` class ! This class must have the `__init__` method which is run as soon as your object is instantiated, and the `get_commands` method which return a dictionnary containing the commands and the according methods of your class to execute 
 
