@@ -12,14 +12,24 @@ In order to handle your plugins in a generic way, we need you to follow some rul
 
 First, a plugin is composed of, at least, two files: the configuration file named `manifest.json` which contains the details of the plugin and a file with the code to execute when the according command is caught.
 
+Easy, isn't it ? Let's move on!
+
+Just below a representation of a repository for a plugin `git` written in `Python`:
+
+
+
+
+
+As you can see, the folder of the plugin should have the explicit name of the plugin. It contains two files, the `manifest.json` and the python file `git.py`.
+
 
 * #### Configuration file
 
-[how write the `manifest.json`](https://github.com/ava-project/ava-plugins-guidelines/wiki/Plugin-configuration-file-description-(JSON))
+[how write the manifest.json](https://github.com/ava-project/ava-plugins-guidelines/wiki/Plugin-configuration-file-description-(JSON))
 
 
 
 
-* #### How write a plugin in `Python`
+* #### How write a plugin in Python
 
 [Python guidelines](https://github.com/ava-project/ava-plugins-guidelines/wiki/Python-guidelines)
