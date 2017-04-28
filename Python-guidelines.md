@@ -22,6 +22,8 @@ This class must have as attribute a dictionnary binding the commands to catch an
 Ok take again our `git` plugin as example:
 
 ```Python
+   import subprocess
+
    class git(object):
     """Git plugin"""
 
@@ -30,6 +32,16 @@ Ok take again our `git` plugin as example:
             'log': self.log,
             'version': self.version,
         }
+
+    def log(self):
+        subprocess.call(["git", "log"])
+
+    def version(self):
+        subprocess.call(["git", "version"])
+
+
+    def get_commands(self):
+        return self.commands
 ```
 
  
