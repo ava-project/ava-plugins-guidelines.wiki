@@ -10,4 +10,4 @@
 
 #### How write a plugin in `Python`
 
-[Python guidelines]
+[Python guidelines](https://github.com/ava-project/ava-plugins-guidelines/wiki/Python-guidelines)
