@@ -1,0 +1,1 @@
+# How write a python class to create a plugin for AVA
