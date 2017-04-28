@@ -17,7 +17,7 @@ Easy, isn't it ? Let's move on!
 Just below a representation of a repository for a plugin `git` written in `Python`:
 
 
-
+![](https://github.com/ava-project/ava-plugins-guidelines/blob/master/static/repository_architecture_example.JPG)
 
 
 As you can see, the folder of the plugin should have the explicit name of the plugin. It contains two files, the `manifest.json` and the python file `git.py`.
