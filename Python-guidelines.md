@@ -19,7 +19,7 @@ This class must have as attribute a dictionnary binding the commands to catch an
 
 * The dictionnary
 
-Ok take again our `git` plugin as example
+Ok take again our `git` plugin as example:
 
 ```Python
    class git(object):
@@ -30,7 +30,6 @@ Ok take again our `git` plugin as example
             'log': self.log,
             'version': self.version,
         }
-
 ```
 
  
