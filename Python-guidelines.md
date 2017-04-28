@@ -4,7 +4,8 @@
 Alright, here we are :) If you are reading these lines that means you choose to develop your plugin for AVA in `Python`...
 Great choice!
 
-You'll see there are only 4 rules to create your plugin ("What only 4? this guy has to be kidding me"):
+You'll see there are only 4 rules to create your plugin... "What only 4? this guy has to be kidding me"
 
 * Python version:
+
 We are using `Python3`, only!
