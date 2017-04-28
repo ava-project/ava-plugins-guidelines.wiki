@@ -5,7 +5,7 @@
 
 Welcome to the guidelines to create your own plugins for AVA! 
 
-As you should know, our Artificial Vocal Assistant is based on a plugin system allowing you to customize your way of using AVA.
+As you should know, our Artificial Vocal Assistant is based on a plugin system allowing you to customize your way of using it.
 Our solution is able to deal with plugins written in `C++`, `Golang` and of course in `Python`.
 
 In order to handle your plugins in a generic way, we need you to follow some rules when you'll write your own plugin.
