@@ -10,6 +10,8 @@ Our solution is able to deal with plugins written in `C++`, `Goland` and of cour
 
 In order to handle your plugins in a generic way, we need you to follow some rules when you'll write your own plugin.
 
+First, a plugin is composed of, at least, two files: the configuration file named `manifest.json` which contains the details of the plugin and a file with the code to execute when the according command is caught.
+
 
 * #### Configuration file
 
