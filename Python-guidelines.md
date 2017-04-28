@@ -9,3 +9,9 @@ You'll see there are only 4 rules to create your plugin... "What only 4? this gu
 * Python version:
 
 We are using `Python3`, only!
+
+
+* Plugin conception
+
+You plugin must be conceived as a `Python` class ! 
+
