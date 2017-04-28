@@ -46,3 +46,30 @@ Ok take again our `git` plugin as example:
 
  As you can see, in the `__init__` method, I am binding the commands that I am expecting to the methods of my class to execute. The ```Python self.commands``` attribute is my dictionnary!
 
+
+* The get_commands method:
+
+
+```Python
+   import subprocess
+
+   class git(object):
+    """Git plugin"""
+
+    def __init__(self):
+        self.commands = {
+            'log': self.log,
+            'version': self.version,
+        }
+
+    def log(self):
+        subprocess.call(["git", "log"])
+
+    def version(self):
+        subprocess.call(["git", "version"])
+
+
+    def get_commands(self):
+        return self.commands
+```
+
