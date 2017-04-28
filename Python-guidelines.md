@@ -71,8 +71,11 @@ Ok, one last thing, implement the `get_commands` method to return our dictionnar
     def version(self):
         subprocess.call(["git", "version"])
 
-
     def get_commands(self):
         return self.commands
 ```
 
+That's all! You are completely ready to write your own plugin :)
+
+
+Don't forget to checkout our website if you want share/discover some awesome plugins! [ava-project](https://www.ava-project.com)
