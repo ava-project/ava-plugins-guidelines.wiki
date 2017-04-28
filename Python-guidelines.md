@@ -41,7 +41,7 @@ Ok take again our `git` plugin as example:
 ```
 
 
- As you can see, in the `__init__` method, I am binding the commands that I am expecting to the methods of my class to execute. 
+ As you can see, in the `__init__` method, I am binding the commands that I am expecting, to the methods of my class to execute. 
 ```Python
    self.commands #is my dicitonnary
 ```
