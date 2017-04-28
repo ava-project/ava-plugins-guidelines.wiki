@@ -81,4 +81,4 @@ That's all! You are completely ready to write your own plugin :)
 
 
 ## Community
-[ava-project](https://www.ava-project.com) Don't forget to checkout our website if you want to share/discover some awesome plugins! 
+Don't forget to checkout our [website](https://www.ava-project.com) if you want to share/discover some awesome plugins! 
