@@ -19,8 +19,7 @@ You plugin must be conceived as a `Python` class ! This class must have as attri
 
 Ok take again our `git` plugin as example
 
-```
-
+```Python
    class git(object):
     "Git plugin"
 
