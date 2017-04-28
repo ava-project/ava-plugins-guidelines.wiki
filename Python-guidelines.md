@@ -75,7 +75,10 @@ Ok, one last thing, implement the `get_commands` method to return our dictionnar
         return self.commands
 ```
 
+
 That's all! You are completely ready to write your own plugin :)
 
 
+
+## Community
 [ava-project](https://www.ava-project.com) Don't forget to checkout our website if you want to share/discover some awesome plugins! 
