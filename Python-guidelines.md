@@ -13,7 +13,9 @@ We are using `Python3`, only!
 
 * Plugin conception:
 
-You plugin must be conceived as a `Python` class ! This class must have as attribute a dictionnary binding the commands to catch and the methods of your class to execute, and the `get_commands` method which returns this dictionnary.
+You plugin must be conceived as a `Python` class and named in the same way as the plugin as well as the folder in which it's located! 
+
+This class must have as attribute a dictionnary binding the commands to catch and the methods of your class to execute, and the `get_commands` method which returns this dictionnary.
 
 * The dictionnary
 
@@ -21,7 +23,7 @@ Ok take again our `git` plugin as example
 
 ```Python
    class git(object):
-    "Git plugin"
+    """Git plugin"""
 
     def __init__(self):
         self.commands = {
