@@ -78,4 +78,6 @@ Ok, one last thing, implement the `get_commands` method to return our dictionnar
 That's all! You are completely ready to write your own plugin :)
 
 
-Don't forget to checkout our website if you want share/discover some awesome plugins! [ava-project](https://www.ava-project.com)
+Don't forget to checkout our website if you want share/discover some awesome plugins! 
+
+[ava-project](https://www.ava-project.com)
