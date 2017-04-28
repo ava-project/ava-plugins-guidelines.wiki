@@ -44,5 +44,5 @@ Ok take again our `git` plugin as example:
         return self.commands
 ```
 
- As you can see, in the `__init__` method, I am binding the commands that I am expecting to the methods of my class to execute.
+ As you can see, in the `__init__` method, I am binding the commands that I am expecting to the methods of my class to execute. The ```Python self.commands``` attribute is my dictionnary!
 
