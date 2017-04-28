@@ -19,7 +19,9 @@ You plugin must be conceived as a `Python` class ! This class must have as attri
 
 Ok take again our `git` plugin as example
 
-```class git(object):
+```
+
+   class git(object):
     "Git plugin"
 
     def __init__(self):
