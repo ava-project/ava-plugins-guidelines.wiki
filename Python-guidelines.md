@@ -13,5 +13,22 @@ We are using `Python3`, only!
 
 * Plugin conception:
 
-You plugin must be conceived as a `Python` class ! This class must have the `__init__` method which is run as soon as your object is instantiated, and the `get_commands` method which return a dictionnary containing the commands and the according methods of your class to execute 
+You plugin must be conceived as a `Python` class ! This class must have as attribute a dictionnary binding the commands to catch and the methods of your class to execute, and the `get_commands` method which returns this dictionnary.
+
+* The dictionnary
+
+Ok take again our `git` plugin as example
+
+```class git(object):
+    "Git plugin"
+
+    def __init__(self):
+        self.commands = {
+            'log': self.log,
+            'version': self.version,
+        }
+
+```
+
+ 
 
